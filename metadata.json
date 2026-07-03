@@ -1,0 +1,6 @@
+{
+  "name": "Full Stack Blog Platform",
+  "description": "An enterprise-grade, SEO-optimized blogging platform with role-based dashboards (Visitor, Registered User, Author, Editor, Admin), a full-featured Markdown CMS editor, nested comment threads, rich analytics charts, simulated newsletter campaigns, and server-side Gemini AI content creation utilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
